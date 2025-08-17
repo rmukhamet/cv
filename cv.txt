@@ -1,0 +1,47 @@
+Rafael Mukhametdzhanov
+SOFTWARE DEVELOPER · GOLANG 5+ YEARS
+Naberejnie Chelny, 423800, Russia (UTC/GMT +3)
+ r-mukhamet@outlook.com |  rmukhamet |  rafaelmoukhametdjanov
+Skills
+Programming Golang(5y+), SQL, REST, gRPC
+Tools Linux, Docker, Git, k8s, postman, nginx, lua
+Tech Git flow, Onion arch, microservices, swagger, unit tests
+Databases PostgreSQL, MongoDB, ELK, Redis
+Languages Russian ‑ native, English ‑ B1+
+Education
+University of Management TISBI Kazan, Russia
+B.S. iN ECOMONiCS 2014
+Experience
+Acronis, Inc. Sofia, Bulgaria (Remote)
+SOFTWARE DEVELOPER · GOLANG May 2021 ‑ October 2023
+• Core team of new distributed application: sync system, provision mocked app subsystem etc... (fsm, access checks,endpoints, batch processing)
+from scratch to stable production
+• Developing integrations with third party services till october 2022
+• golang, PostgreSQL, microservices, k8s, REST, private cloud related API
+Regemini, Inc. (Remote) California, USA
+SOFTWARE DEVELOPER · GOLANG May 2020 ‑ May 2021
+• Developing web forum scrapping microservices
+• golang, ELK, Kafka, Mongo
+Technology, LLC. Naberejnie Chelny, Russia
+SOFTWARE DEVELOPER · GOLANG Oct 2019 ‑ May 2020
+• Developing functional testing tool for API
+• golang, PostgreSQL, MSSQL, SOAP
+Zirra.co Ltd alternative alternative data finance analysing platform SOFTWARE DEVELOPER · GOLANG Tel Aviv, Israil (Remote)
+Apr 2018 ‑ Sep 2019
+• Programming of data systems that extract information from many sources, then process, then normalize, and analyze the information that
+powers product.
+• Adding new data sources, expanding existing data processing capabilities and integrating new models and analytics.
+• Processing structured and unstructured data to produce trading signals and indicators.
+• Increase data quality using AWS MTurk in order to increase data quality.
+• mongoDB, PostgreSQL (pgx), docker, aws mturk, HTML parsing(goquery), rest API (go‑restful), unit tests
+Realty Cloud ‑ selling e‑signed authority document about asset owners TEAM LEAD/FRONTEND DEVELOPER • SaltStack, gitlab CI, nomad, golang, typescript angular 6, PostgreSQL
+Naberejnie Chelny, Russia
+Dec 2017 ‑ May 2018
+TruckMove ‑ transport management system CTO Naberejnie Chelny, Russia
+Apr 2015 ‑ Dec 2017
+• SaltStack, gitlab CI, nomad, consul, golang, typescript angular 6, PostgreSQL, EGTS, Asterisk, microservices (go‑micro), GPRC
+Interests
+• Reading
+• Family
+• Statistics
+MARCH 4, 2024 RAFAEL MUKHAMETDZHANOV · CURRiCULUM ViTAE 1

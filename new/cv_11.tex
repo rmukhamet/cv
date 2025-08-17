@@ -1,0 +1,214 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cies Resume/CV
+% LaTeX Template
+% Version 1.1 (20/7/14)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% Original author:
+% Cies Breijs (cies@kde.nl)
+% https://github.com/cies/resume with extensive modifications by:
+% Vel (vel@latextemplates.com)
+%
+% License:
+% CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[10pt,a4paper]{article} % Font size (10-12pt) and paper size (a4paper, letterpaper, legalpaper, etc)
+\input{cv_vars} % Подключаем файл с переменными
+
+\input{structure} % Include structure.tex which contains packages and document layout definitions
+
+\hyphenation{Some-long-word} % Specify custom hyphenation points in words with dashes where you would like hyphenation to occur, or alternatively, don't put any dashes in a word to stop hyphenation altogether
+
+\begin{document} 
+
+%----------------------------------------------------------------------------------------
+%	NAME AND CONTACT INFORMATION
+%----------------------------------------------------------------------------------------
+
+%\maintitle{Rafael Mukhametdzhanov}{}  % Your name and date of birth or subtitle
+\maintitle{\cvName}{} 
+
+\noindent\href{mailto:\cvEmail}{\cvEmail}\bull % Your email address
+\textsmaller{+}\cvPhone \bull \cvTelegram \textit{(telegram)}\bull % Your phone number(s) and Skype username
+\cvCurrentState % Your address
+
+\spacedhrule{0.9em}{-0.4em} % Horizontal rule - the first bracket is whitespace before and the second is after
+
+%----------------------------------------------------------------------------------------
+%	SUMMARY SECTION
+%----------------------------------------------------------------------------------------
+
+\roottitle{Summary} % Root section title
+
+\vspace{-1.3em} % Reduce whitespace after the Summary heading and the two-column content
+
+\begin{multicols}{2}  % Start a two-column layout
+\noindent \textit{\cvMainExp}\\
+% \cvSummary
+\cvTools
+\cvLanguages
+\end{multicols}
+
+\spacedhrule{0.5em}{-0.4em} % Horizontal rule - the first bracket is whitespace before and the second is after
+
+%----------------------------------------------------------------------------------------
+%	EXPERIENCE SECTION
+%----------------------------------------------------------------------------------------
+
+\roottitle{Experience} % Top level section
+
+\headedsection % Employer name which can include a hyperlink and location/URL on the right side of the page
+{\href{https://wildberries.ru}{WildBerries}}
+{\textsc{Russia}} {
+
+\headedsubsection % Job title entry for the current employer
+{Golang developer}
+{Apr '24 -- Present}
+{\bodytext{Intellecap is a social-sector advisory firm serving corporates, non-profits, development agencies and governments working in developing markets. I assessed their software development team and methodologies, trained their developers and build several web applications. One of those apps is \href{http://www.mostfit.org}{Mostfit}, an open source \acr{MIS} for \href{http://en.wikipedia.org/wiki/Microcredit}{microcredit} lenders.}}
+}
+%------------------------------------------------
+
+\headedsection % Employer name which can include a hyperlink and location/URL on the right side of the page
+{\href{https://www.acronis.com}{Acronis, Inc.}}
+{\textsc{Bulgaria}} {
+
+\headedsubsection % Job title entry for the current employer
+{Golang developer}
+{May '21 -- Oct '23}
+{\bodytext{• Core team of new distributed application: sync system, provision mocked app subsystem etc... (fsm, access checks,endpoints, batch processing)\\
+from scratch to stable production\\
+• Developing integrations with third party services till October 2022\\
+• Golang, PostgreSQL, microservices, k8s, REST, private cloud related API}}
+}
+
+%------------------------------------------------
+
+\headedsection % Employer name which can include a hyperlink and location/URL on the right side of the page
+{\href{https://geminiadvisory.io}{Regemini, Inc.}}
+{\textsc{California, USA (remote)}} {
+
+\headedsubsection % Job title entry for the current employer
+{Golang developer}
+{May '20 -- May '21}
+{\bodytext{• Developing web forum scrapping microservices.\\
+• Golang, ELK, Kafka, Mongo.}}
+}
+
+%------------------------------------------------
+
+\headedsection % Employer name which can include a hyperlink and location/URL on the right side of the page
+{Technology, LLC.}
+{\textsc{Russia}} {
+
+\headedsubsection % Job title entry for the current employer
+{Golang developer}
+{Oct '19 -- May '20}
+{\bodytext{• Developing functional testing tool for API\\
+• golang, PostgreSQL, MSSQL, SOAP, PGplsql}}
+}
+
+%------------------------------------------------
+
+\headedsection % Employer name which can include a hyperlink and location/URL on the right side of the page
+{Zirra.co Ltd}
+{\textsc{Tel Aviv, Israel (remote)}} {
+
+\headedsubsection % Job title entry for the current employer
+{Golang developer}
+{Apr '18 -- Sep '19}
+{\bodytext{• Programming of data systems that extract information from many sources, then process, then normalize, and analyze the information that
+powers product.\\
+• Adding new data sources, expanding existing data processing capabilities and integrating new models and analytics.\\
+• Processing structured and unstructured data to produce trading signals and indicators.\\
+• Increase data quality using AWS MTurk in order to increase data quality.\\
+• mongoDB, PostgreSQL (pgx), docker, aws mturk, HTML parsing(goquery), rest API (go‑restful), unit tests}}
+}
+
+\headedsection % Employer name which can include a hyperlink and location/URL on the right side of the page
+{Realty Cloud}
+{\textsc{Russia}} {
+
+\headedsubsection % Job title entry for the current employer
+{Team lead/frontend developer}
+{Dec '17 -- May '18}
+{\bodytext{SaltStack, gitlab CI, nomad, golang, typescript Angular 6, PostgreSQL}}
+}
+%------------------------------------------------
+
+\headedsection % Employer name which can include a hyperlink and location/URL on the right side of the page
+{TruckMove}
+{\textsc{Russia}} {
+
+\headedsubsection % Job title entry for the current employer
+{founder CTO}
+{Apr '15 -- Dec '17}
+{\bodytext{SaltStack, gitlab CI, nomad, consul, golang, typescript Angular 6, PostgreSQL, EGTS, Asterisk, microservices (go‑micro), GPRC}}
+}
+
+% \begin{center}
+% \textit{Please refer to \href{http://www.linkedin.com/in/}{my Linkedin profile} for the complete list of work experiences along with recommendations.}
+% \end{center}
+
+%------------------------------------------------
+
+\spacedhrule{-0.2em}{-0.4em} % Horizontal rule - the first bracket is whitespace before and the second is after
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+
+\roottitle{Education} % Top level section
+
+\headedsection % Employer name which can include a hyperlink and location/URL on the right side of the page
+{\cvEducationSchool}
+{\textsc{\cvEducationCity}} {
+
+\headedsubsection % Job title entry for the current employer
+{\cvEducationDegree}
+{\cvEducationYear}
+{\bodytext{}}
+}
+
+\spacedhrule{0.5em}{-0.4em} % Horizontal rule - the first bracket is whitespace before and the second is after
+
+%----------------------------------------------------------------------------------------
+%	SKILLS SECTION
+%----------------------------------------------------------------------------------------
+
+\roottitle{Skills} % Top level section
+\inlineheadsection % Special section that has an inline header with a 'hanging' paragraph
+{Technical specialties:}
+{Software design and implementation, with(in) a team. I am Golang developer. Solid knowledge of web technologies:\, \acr{gRPC}, \acr{REST}, \acr{SOAP}. Linux administration skills:\ bash, Nginx, Postgres\acr{SQL}\\
+Tools: Linux, Docker, Git, k8s, postman, nginx, lua\\
+Tech: Git flow, Onion arch, microservices, swagger, unit tests\\
+}
+
+%------------------------------------------------
+
+
+
+%------------------------------------------------
+
+% \spacedhrule{1.6em}{-0.4em} % Horizontal rule - the first bracket is whitespace before and the second is after
+
+%----------------------------------------------------------------------------------------
+%	INTERESTS SECTION
+%----------------------------------------------------------------------------------------
+
+% \roottitle{Interests} % Top level section
+
+% \inlineheadsection % Special section that has an inline header with a 'hanging' paragraph
+% {Non-exhaustive and in alphabetical order:}
+% {Art, Buddhism, cryptography, music, open source, philosophy, software engineering, travel, typography (e.g.\ graphic design, \LaTeX), \acr{UI}/\acr{UX} and vegetarian cooking.}
+
+%----------------------------------------------------------------------------------------
+
+\end{document}
